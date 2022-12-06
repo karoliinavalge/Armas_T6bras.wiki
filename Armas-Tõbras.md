@@ -12,9 +12,16 @@ Meie veebileht koosneb avalehest ja kolmest alamlehest: pood, kasvatamine ja mei
 
 Avalehel on veebilehte tutvustav sektsioon, looma õiget hoolitsust tutvustav sekstioon ja valik loomi e-poest.
 
-Poe lehel on valik 
+Poe lehel on valik erinevatest lemmikloomadest.
+
+Kasvatamise lehekülg toob välja tähtsaimad aspektid lemmikloomade õige hoolitsuse kohta.
+
+Meist leheküljel on meie tiimi tutvustus ja tagasisideform.
 
 Igal lehel on ka päis ja jalus lehe logo, nime ja alamlehtede/sotsiaalmeedia linkidega. 
 
 ## Tööjaotus
+
+Meie tiimi liikmed on Vanessa Apuhtin ja Karoliina Valge. Mõlema üks ülesanne oli üldiselt paika panna veebilehe disain. Veebilehe loomisel tegi Vanessa avalehe ja mesit lehe ning Karoliina tegi kasvatamise ja poe lehe.
+
 
